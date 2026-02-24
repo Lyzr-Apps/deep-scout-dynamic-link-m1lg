@@ -1,0 +1,44 @@
+{
+  "agent_name": "Defence Tech Deal Finder",
+  "agent_id": "699d8533ab180468c6417425",
+  "description": "An AI agent that finds and analyzes defence technology startup deals and fundraising rounds in India. It searches for recent funding rounds, investments, and M&A activity in the Indian defence tech sector.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "deals": [
+      {
+        "company_name": "string",
+        "deal_type": "string",
+        "amount": "string",
+        "investors": "string",
+        "date": "string",
+        "description": "string",
+        "sector": "string",
+        "stage": "string",
+        "notable_aspects": "string"
+      }
+    ],
+    "total_deals_found": "number",
+    "market_insights": "string"
+  },
+  "example_response": {
+    "summary": "A brief overview of the current Indian defence tech funding landscape",
+    "deals": [
+      {
+        "company_name": "Name of the company",
+        "deal_type": "Type of deal - Series A, Seed, Acquisition, IPO, etc.",
+        "amount": "Amount raised or deal value",
+        "investors": "Lead investors or participating investors",
+        "date": "Date or timeframe of the deal",
+        "description": "What the company does",
+        "sector": "Defence sub-sector - drones, electronics, cyber, space, etc.",
+        "stage": "Company stage - early, growth, late, public",
+        "notable_aspects": "Any notable aspects of the deal"
+      }
+    ],
+    "total_deals_found": 0,
+    "market_insights": "Key insights about the Indian defence tech investment market"
+  }
+}

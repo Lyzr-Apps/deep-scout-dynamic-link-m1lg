@@ -1,0 +1,23 @@
+{
+  "agent_ids": {
+    "defence_deals_agent": "699d8533ab180468c6417425"
+  },
+  "agents": [
+    {
+      "node_id": "defence_deals_agent",
+      "agent_id": "699d8533ab180468c6417425",
+      "name": "Defence Tech Deal Finder",
+      "model": "perplexity/sonar-pro",
+      "provider": "perplexity",
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "web_search": true
+      }
+    }
+  ],
+  "rag_ids": {},
+  "schedules": {}
+}

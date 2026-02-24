@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "defence_deals_agent",
+      "type": "Agent",
+      "label": "Defence Tech Deal Finder",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Deals Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "defence_deals_agent"
+    },
+    {
+      "source": "defence_deals_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "defence_deals_agent",
+      "agent_id": "699d8533ab180468c6417425",
+      "name": "Defence Tech Deal Finder",
+      "description": "An AI agent that finds and analyzes defence technology startup deals and fundraising rounds in India. It searches for recent funding rounds, investments, and M&A activity in the Indian defence tech sector.",
+      "model": "perplexity/sonar-pro",
+      "provider": "perplexity",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "web_search": true
+      }
+    }
+  ]
+}
